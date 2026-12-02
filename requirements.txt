@@ -1,0 +1,12 @@
+Django>=4.2
+psycopg2-binary>=2.9
+joblib
+pandas
+numpy
+Pillow
+xgboost
+scikit-learn
+djangorestframework
+django-cors-headers
+python-dotenv
+
